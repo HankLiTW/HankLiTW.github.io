@@ -5,19 +5,58 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/academic.css?v=ivory-1"></head>
-<body><a class="skip" href="#main">Skip to content</a><header><div class="shell bar">
-<a class="signature" href="./">Ming-Han Li</a><nav aria-label="Main navigation"><a href="./" aria-current="page">Home</a><a href="research.html">Research</a><a href="cv.html">CV</a></nav></div></header>
-<main id="main"><section class="wash" id="top"><div class="shell hero">
-<div><p class="overline">Information economics &amp; operations management</p>
-<h1>Ming-Han Li</h1><p class="lede">I study how information and incentives shape strategic interactions among firms, consumers, and platforms.</p>
-<div class="actions"><a class="button" href="research.html">Explore research</a><a href="mailto:liminghan045@gmail.com">Get in touch</a></div></div>
-<figure><img src="assets/MingHanLi.jpg" width="1378" height="1850" alt="Ming-Han Li"></figure></div></section>
-<section class="shell split profile" id="about"><h2 class="label">Profile</h2><p class="standfirst">I hold an MSc in Econometrics and Mathematical Economics from the London School of Economics and Political Science, and undergraduate degrees in statistics and economics from National Chengchi University in Taiwan.</p></section>
-<section class="shell split" id="research"><div><h2 class="label">Current research</h2><p class="meta">Work in progress · 2026</p></div>
-<div><h3 class="feature"><a href="research.html#working-paper">Dynamic Pricing with Online Reviews and Heterogeneous Recency Weights</a></h3>
-<p>Can a price increase lower a product’s rating even when nobody rates it on price? In my model, it can. The explanation lies in who still buys the product and leaves a review.</p>
-<a class="textlink" href="research.html#working-paper">Read the research summary</a></div></section><script>
+<link rel="stylesheet" href="assets/academic.css?v=ivory-1">
+<link rel="stylesheet" href="assets/research-notebook.css?v=2">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="notebook" id="top">
+    <aside class="author-rail" aria-label="Author and navigation">
+      <div class="rail-inner">
+        <div class="author">
+          <img src="assets/MingHanLi.jpg" alt="" width="1378" height="1850">
+          <div>
+            <a class="author-name" href="./">Ming-Han Li</a>
+            <p>Information economics<br>&amp; operations management</p>
+          </div>
+        </div>
+        <nav aria-label="Main navigation">
+          <a href="./" aria-current="page">Home</a>
+          <a href="research.html">Research</a>
+          <a href="cv.html">CV</a>
+          <a href="mailto:liminghan045@gmail.com">Email</a>
+        </nav>
+      </div>
+    </aside>
+    <div class="reading-column">
+      <main id="main" class="home">
+        <section id="about" class="interests home-profile">
+          <h1 class="overline">Profile</h1>
+          <p>I study how information and incentives shape strategic interactions among firms, consumers, and platforms.</p>
+          <div class="education-note">
+            <p>I hold an MSc in Econometrics and Mathematical Economics from the London School of Economics and Political Science, and undergraduate degrees in statistics and economics from National Chengchi University in Taiwan.</p>
+            <a class="reading-link" href="cv.html">View CV</a>
+          </div>
+        </section>
+        <section id="research" class="project home-project" aria-labelledby="current-project">
+          <p class="overline">Work in progress · 2026</p>
+          <h2 id="current-project"><a href="research.html#working-paper">Dynamic Pricing with Online Reviews and Heterogeneous Recency Weights</a></h2>
+          <p class="project-question">Can a price increase lower a product’s rating even when nobody rates it on price?</p>
+          <p class="project-preview">In my model, it can. The explanation lies in who still buys the product and leaves a review.</p>
+          <a class="reading-link" href="research.html#project-note">Read the research summary</a>
+        </section>
+      </main>
+      <footer id="contact">
+        <a href="mailto:liminghan045@gmail.com">Email</a>
+        <a href="https://github.com/HankLiTW">GitHub</a>
+        <a href="https://www.linkedin.com/in/ming-han-li-6b7797216/">LinkedIn</a>
+      </footer>
+    </div>
+  </div>
+
+  <script>
 const cvSections = ['#education', '#teaching', '#honors'];
 if (cvSections.includes(location.hash)) location.replace('cv.html' + location.hash);
-</script></main><footer id="contact"><div class="shell foot"><span>Ming-Han Li</span><div><a href="mailto:liminghan045@gmail.com">Email</a><a href="https://github.com/HankLiTW">GitHub</a><a href="https://www.linkedin.com/in/ming-han-li-6b7797216/">LinkedIn</a></div></div></footer></body></html>
+</script>
+</body>
+</html>

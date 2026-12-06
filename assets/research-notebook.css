@@ -1,4 +1,4 @@
-/* Loaded only by the Research page. */
+/* Shared notebook layout for Home, Research and CV. */
 html { scroll-padding-top: 1.5rem; }
 body { background: var(--paper); }
 .notebook {
@@ -90,4 +90,40 @@ footer { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; padding: 1.5rem 0 2r
   .interests p, .project h2, .extension h2 { font-size: 19pt; }
   .interests, .project, .extension, .assistance { padding-block: 12pt; }
   .paper-panel[hidden] { display: block; }
+}
+
+/* Home and CV share the reading column and its section rules with Research. */
+.home-profile .education-note { margin-top: 1.4rem; }
+.home-profile .education-note p, .project-preview {
+  max-width: 65ch;
+  margin: 0 0 .65rem;
+  color: #423d36;
+  font: 400 1rem/1.72 var(--sans);
+  letter-spacing: normal;
+}
+.reading-link { display: inline-flex; align-items: center; min-height: 44px; font: 500 .9rem/1.5 var(--sans); }
+.home-project h2 a { text-decoration: none; }
+.home-project .project-preview { margin: .85rem 0 .3rem; }
+.cv-intro { padding-bottom: clamp(1.75rem, 3vw, 2.8rem); }
+.cv-intro h1 { margin: 0 0 .6rem; font-size: clamp(2.6rem, 4.5vw, 4.25rem); line-height: 1.04; letter-spacing: -.035em; }
+.print-author { display: none; }
+.cv-section { padding: clamp(1.85rem, 3vw, 2.8rem) 0; border-top: 1px solid var(--line); }
+.cv-section:first-of-type { border-color: var(--ink); }
+.cv-section h3 { margin: 0; font-size: clamp(1.48rem, 2.1vw, 2.05rem); letter-spacing: -.015em; }
+.cv-section p { margin: .45rem 0; max-width: 68ch; color: #423d36; }
+.cv-section .entryhead { flex-direction: column; gap: .22rem; }
+.cv-section .dates { font-size: .8rem; }
+.cv-section .entry + .entry { margin-top: 1.5rem; padding: 0; border: 0; }
+@media print {
+  .cv-intro { padding: 0 0 6pt; }
+  .cv-intro h1 { font-size: 15pt; margin: 2pt 0; }
+  .print-author { display: block; margin: 0; font: 500 23pt var(--serif); }
+  .cv-section { padding: 7pt 0; }
+  .cv-section .overline { font-size: 9pt; margin: 0 0 4pt; }
+  .cv-section .entryhead { display: block; }
+  .cv-section h3 { font-size: 11pt; display: inline; }
+  .cv-section .dates { font-size: 8pt; margin-left: 5pt; }
+  .cv-section p { max-width: none; margin: 2pt 0; }
+  .cv-section .entry + .entry { margin-top: 6pt; }
+  .cv .screen { display: none; }
 }
