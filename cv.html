@@ -7,8 +7,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/academic.css?v=ivory-1">
 <link rel="stylesheet" href="assets/research-notebook.css?v=2">
+<link rel="stylesheet" href="assets/cv-notebook.css?v=3">
 </head>
-<body>
+<body class="cv-page">
   <a class="skip" href="#main">Skip to content</a>
   <div class="notebook">
     <aside class="author-rail" aria-label="Author and navigation">
@@ -23,39 +24,99 @@
         <nav aria-label="Main navigation">
           <a href="./">Home</a>
           <a href="research.html">Research</a>
-          <a href="cv.html" aria-current="page">CV</a>
+          <a href="cv.html?v=notebook-3" aria-current="page">CV</a>
           <a href="mailto:liminghan045@gmail.com">Email</a>
         </nav>
+        <div class="cv-print-rail">
+          <h2>Contact</h2>
+          <p><a href="mailto:liminghan045@gmail.com">liminghan045@gmail.com</a><br>
+          <a href="https://hanklitw.github.io/">hanklitw.github.io</a><br>
+          <a href="https://github.com/HankLiTW">GitHub · HankLiTW</a><br>
+          <a href="https://www.linkedin.com/in/ming-han-li-6b7797216/">LinkedIn · Ming-Han Li</a></p>
+          <h2>Research interests</h2>
+          <p>Information economics in operations management</p>
+          <p>Dynamic pricing and social learning</p>
+          <p>Strategic consumer behavior</p>
+          <p>Information sharing and platform design</p>
+          <p>Contract theory</p>
+          <h2>Honours</h2>
+          <p>Academic Excellence Award, four-time recipient, NCCU</p>
+          <p>Taishan Academic Scholarship in Statistics, 2020</p>
+          <h2>Skills</h2>
+          <p>Python (pandas, statsmodels, scikit-learn), R, Stata, MATLAB, SAS, LaTeX</p>
+          <h2>Languages</h2>
+          <p>Mandarin (native)<br>English (fluent)</p>
+        </div>
       </div>
     </aside>
     <div class="reading-column">
       <main id="main" class="cv">
         <div class="cv-intro">
-          <p class="print-author">Ming-Han Li</p>
           <h1>Curriculum vitae</h1>
-          <a class="reading-link screen" href="assets/CV_Ming_Han_Li.pdf" download>Download CV (PDF)</a>
-          <p class="print-contact"><a href="mailto:liminghan045@gmail.com">liminghan045@gmail.com</a> · <a href="https://hanklitw.github.io/">hanklitw.github.io</a></p>
+          <a class="reading-link screen" href="assets/CV_Ming_Han_Li.pdf?v=notebook-3" download="CV_Ming_Han_Li.pdf">Download CV (PDF)</a>
         </div>
-        <section class="cv-section" id="education"><h2 class="overline">Education</h2><div>
-          <div class="entry">
+        <ul class="cv-index screen" aria-label="CV sections">
+          <li><a href="#education">Education</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#teaching">Teaching</a></li>
+          <li><a href="#honors">Honours</a></li>
+          <li><a href="#skills">Skills</a></li>
+        </ul>
+        <section class="cv-section" id="education">
+          <h2 class="overline">Education</h2>
+          <article class="entry">
             <div class="entryhead"><h3>London School of Economics and Political Science</h3><span class="dates">Sep 2024 – Jul 2025</span></div>
-            <p>MSc in Econometrics and Mathematical Economics. Ranked first in Contracts and Organisations (85/100).</p></div>
-          <div class="entry">
+            <p>MSc in Econometrics and Mathematical Economics · London, United Kingdom</p>
+            <p>Ranked first in Contracts and Organisations (85/100).</p>
+          </article>
+          <article class="entry">
             <div class="entryhead"><h3>National Chengchi University</h3><span class="dates">Sep 2018 – Jan 2023</span></div>
-            <p>BS in Statistics and BA in Economics. GPA 4.20/4.30 (top 5%). Certificate in Mathematical Finance.</p></div></div></section>
-        <section class="cv-section" id="research"><h2 class="overline">Research</h2><div>
-          <div class="entry">
+            <p>BS in Statistics and BA in Economics · Taipei, Taiwan</p>
+            <p>GPA 4.20/4.30 (top 5%). Certificate in Mathematical Finance.</p>
+            <p>Selected coursework included Real Analysis (measure theory and Lebesgue integration, A+), Probability and Measure Theory (A+), Advanced Calculus (A+/A), Linear Algebra (A+), Differential Equations (A+), Game Theory (A+) and Choice under Uncertainty (A+).</p>
+          </article>
+        </section>
+        <section class="cv-section" id="research">
+          <h2 class="overline">Research</h2>
+          <article class="entry">
             <div class="entryhead"><h3>Dynamic Pricing with Online Reviews and Heterogeneous Recency Weights</h3><span class="dates">2026 – present</span></div>
-            <p>Independent research. I use a three-period pricing model to show how differences in the weight buyers place on recent reviews can reverse the effect of price on ratings. I derive conditions for retaining both groups or serving only optimistic buyers and study the welfare implications numerically.</p><a class="screen" href="research.html#working-paper">Research summary</a></div>
-          <div class="entry">
-            <div class="entryhead"><h3>Research Assistant, National Taiwan University</h3><span class="dates">Jun 2023 – Aug 2024</span></div>
-            <p>Supervisor: Prof. Chen-Ying Huang. I designed and ran a behavioural study of decision-making autonomy and built a Python tool that reduced data processing from two days to three hours.</p><p>I also led the construction of a publication database covering more than 30 economics and finance journals, with automated author-affiliation matching for Taiwanese research institutions.</p></div></div></section>
-        <section class="cv-section" id="teaching"><h2 class="overline">Leadership &amp; teaching</h2><div>
-          <div class="entry">
-            <div class="entryhead"><h3>Mathematics Information Technology Club, NCCU</h3><span class="dates">Sep 2019 – Jan 2023</span></div>
-            <p>President. Taught biweekly statistics and machine-learning sessions for about 20 students and organised an annual university-wide event for 60 participants.</p><a class="screen" href="https://github.com/HankLiTW/Past-Project/tree/main/MITc%20Turtorial">Teaching materials</a></div></div></section>
-        <section class="cv-section" id="honors"><h2 class="overline">Honours</h2><div><p>Academic Excellence Award, four-time recipient, National Chengchi University.</p><p>Taishan Academic Scholarship in Statistics, 2020.</p></div></section>
-        <section class="cv-section" id="skills"><h2 class="overline">Skills &amp; languages</h2><div><p>Python (pandas, statsmodels, scikit-learn), R, Stata, MATLAB, SAS and LaTeX.</p><p>Mandarin (native) and English (fluent).</p></div></section>
+            <p class="role">Independent research · Work in progress</p>
+            <p>I developed a three-period model with Markovian product quality, a single posted price and pooled anonymous reviews. Two groups of buyers share a prior but give different weights to recent reviews.</p>
+            <p>Solving the model by backward induction, I show that a price increase can lower ratings by changing which group buys and reviews. Even when ratings reflect experience alone, the seller may price below the myopic optimum or exclude pessimistic buyers.</p>
+            <p>In numerical comparisons, accounting for heterogeneous learning can raise profit and consumer surplus when both groups are served. Excluding pessimistic buyers can lower consumer surplus.</p>
+            <a class="screen" href="research.html#working-paper">Research summary</a>
+          </article>
+          <article class="entry">
+            <div class="entryhead"><h3>Decision-making autonomy and emotional outcomes</h3><span class="dates">Jun 2023 – Aug 2024</span></div>
+            <p class="role">Research Assistant, National Taiwan University · Taipei, Taiwan</p>
+            <p>Advised by Prof. Chen-Ying Huang, I led the design and implementation of a behavioural economics study, including participant recruitment and data collection. I built a Python tool with a graphical interface that cut processing time from two days to three hours.</p>
+            <p>I reviewed the literature, developed experimental materials and prepared research presentations.</p>
+          </article>
+          <article class="entry">
+            <div class="entryhead"><h3>Publication database for Taiwan-affiliated scholars in economics</h3><span class="dates">Jun 2023 – Aug 2024</span></div>
+            <p class="role">Research Assistant, National Taiwan University · Taipei, Taiwan</p>
+            <p>Advised by Prof. Chen-Ying Huang, I led a team building a database covering more than 30 economics and finance journals. I developed and documented journal-specific Python pipelines using Selenium, BeautifulSoup, pandas and the Crossref API to standardise author, affiliation, title, journal, publication date, volume and URL data across publishers.</p>
+            <p>I matched affiliations to Taiwanese universities and Academia Sinica, delivering analysis-ready datasets in about two weeks and resolving a months-long bottleneck.</p>
+          </article>
+        </section>
+        <section class="cv-section" id="teaching">
+          <h2 class="overline">Leadership &amp; teaching</h2>
+          <article class="entry">
+            <div class="entryhead"><h3>President, Mathematics Information Technology Club, NCCU</h3><span class="dates">Sep 2019 – Jan 2023</span></div>
+            <p>I taught biweekly statistics and machine-learning sessions for about 20 students and organised an annual university-wide event for 60 participants.</p>
+            <a class="screen" href="https://github.com/HankLiTW/Past-Project/tree/main/MITc%20Turtorial">Teaching materials</a>
+          </article>
+        </section>
+        <section class="cv-section" id="honors">
+          <h2 class="overline">Honours</h2>
+          <p>Academic Excellence Award, four-time recipient, National Chengchi University.</p>
+          <p>Taishan Academic Scholarship in Statistics, 2020.</p>
+        </section>
+        <section class="cv-section" id="skills">
+          <h2 class="overline">Skills &amp; languages</h2>
+          <p>Python (pandas, statsmodels, scikit-learn), R, Stata, MATLAB, SAS and LaTeX.</p>
+          <p>Mandarin (native) and English (fluent).</p>
+        </section>
       </main>
       <footer id="contact">
         <a href="mailto:liminghan045@gmail.com">Email</a>

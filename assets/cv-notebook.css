@@ -1,0 +1,52 @@
+.cv-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .15rem 1.35rem;
+  padding: .45rem 0;
+  margin: 0;
+  border-top: 1px solid var(--ink);
+  list-style: none;
+}
+.cv-index a { display: inline-flex; align-items: center; min-height: 44px; font-size: .88rem; }
+.cv-page .cv-intro { padding-bottom: 1.5rem; }
+.cv-page .cv-section:first-of-type { border-color: var(--line); }
+.cv-print-rail { display: none; }
+.cv-page .cv-section .role { color: var(--muted); font-size: .9rem; }
+@media print {
+  @page { size: letter; margin: 0; }
+  html, body { margin: 0; padding: 0; }
+  .cv-page { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .cv-page .notebook {
+    display: grid; grid-template-columns: 148pt minmax(0, 1fr);
+    width: 100%; max-width: none; min-height: 791pt; margin: 0;
+  }
+  .cv-page .author-rail {
+    display: block; position: static; background: #f1ebde; border: 0;
+    border-right: .6pt solid #b39262;
+  }
+  .cv-page .rail-inner { position: static; padding: 27pt 13pt 16pt 17pt; }
+  .cv-page .author-rail::before, .cv-page .author-rail nav,
+  .cv-page footer, .cv-page .cv-index, .cv-page #honors, .cv-page #skills { display: none; }
+  .cv-page .author { display: block; }
+  .cv-page .author img { margin: 0 0 11pt; width: 44pt; height: 55pt; object-fit: cover; }
+  .cv-page .author-name { font: 500 21pt/1.05 var(--serif); letter-spacing: -.6pt; }
+  .cv-page .author p { margin: 4pt 0; font-size: 8.2pt; line-height: 1.35; }
+  .cv-print-rail { display: block; margin-top: 13pt; border-top: .6pt solid var(--brass-soft); }
+  .cv-print-rail h2, .cv-page .cv-section .overline {
+    font: 600 8pt/1.25 var(--sans); text-transform: uppercase; letter-spacing: 1pt; color: var(--brass);
+  }
+  .cv-print-rail h2 { margin: 14pt 0 4pt; }
+  .cv-print-rail p { font: 400 8.5pt/1.38 var(--sans); margin: 0 0 5pt; color: #423d36; }
+  .cv-page .reading-column { width: auto; max-width: none; padding: 25pt 20pt 16pt 18pt; }
+  .cv-page .cv-intro { padding-bottom: 8pt; }
+  .cv-intro h1 { font: 500 25pt/1.05 var(--serif); margin: 0; letter-spacing: -.5pt; }
+  .cv-page .cv-section { border-top: .6pt solid var(--line); padding: 9pt 0 5pt; }
+  .cv-page .cv-section:first-of-type { border-color: var(--ink); }
+  .cv-page .cv-section .overline { margin: 0 0 6pt; }
+  .cv-page .entryhead { display: block; }
+  .cv-page .cv-section h3 { display: block; font: 500 12.25pt/1.13 var(--serif); letter-spacing: -.1pt; }
+  .cv-page .cv-section .dates { display: block; margin: 2pt 0; font: 500 7.7pt/1.1 var(--sans); color: var(--brass); }
+  .cv-page .cv-section p { font: 400 9.4pt/1.28 var(--sans); margin: 2.8pt 0; }
+  .cv-page .cv-section .role { font-size: 8.3pt; color: var(--muted); }
+  .cv-page .cv-section .entry + .entry { margin-top: 8pt; }
+}
