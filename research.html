@@ -5,17 +5,96 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/academic.css?v=ivory-1"></head>
-<body><a class="skip" href="#main">Skip to content</a><header><div class="shell bar">
-<a class="signature" href="./">Ming-Han Li</a><nav aria-label="Main navigation"><a href="./">Home</a><a href="research.html" aria-current="page">Research</a><a href="cv.html">CV</a></nav></div></header>
-<main id="main"><div class="shell"><div class="pagehead"><h1>Research</h1><p class="intro">My interests span dynamic pricing, social learning, platform design and contract theory.</p></div>
-<section class="split" id="working-paper"><div><h2 class="label">Work in progress</h2><p class="meta">December 2026<br>Ming-Han Li</p></div><article>
-<h3 class="feature">Dynamic Pricing with Online Reviews and Heterogeneous Recency Weights</h3>
-<p class="standfirst">Two shoppers read the same reviews. One trusts the latest rating, the other trusts the longer record. How should a seller price when it can charge them only one price?</p>
-<p>After a disappointing review, the more pessimistic shoppers still willing to buy tend to be those who particularly like the product. Raising the price can push enough of them out to lower the next average rating, even when buyers judge only their experience. In that case, the seller may find it profitable to cut today’s price to protect tomorrow’s demand.</p>
-<details><summary>Abstract</summary><p>I study a three-period model of a seller facing consumers who share a prior about product quality but place different weights on recent reviews. All buyers observe the same price and contribute to one pool of ratings. Once beliefs diverge, a price increase changes the mix of reviewers across groups and can lower the average rating. I derive conditions under which the seller prices below the single-period monopoly price, and a terminal threshold at which it serves only the more optimistic group. In numerical comparisons, accounting for heterogeneous learning can raise both profit and consumer surplus when both groups are served, while exclusion can reduce consumer surplus.</p></details>
-<a class="textlink" href="mailto:liminghan045@gmail.com?subject=Research%20enquiry%3A%20Dynamic%20Pricing%20with%20Online%20Reviews">Request the paper by email</a></article></section>
-<section class="split"><div><h2 class="label">Model extension</h2></div><div><h3>Investment in product quality</h3><p>I am extending the model to ask when better reviews give a seller an incentive to invest in quality. An early good review can attract buyers who respond quickly to news. How much is that review worth if the same buyers also forget it quickly?</p></div></section>
-<section class="split"><div><h2 class="label">Research assistance</h2><p class="meta">National Taiwan University<br>2023–2024</p></div>
-<div><h3>Decision-making autonomy and emotional outcomes</h3><p>Working with Prof. Chen-Ying Huang, I helped design and run a behavioural experiment and built a Python tool that cut data-processing time from two days to three hours.</p><a href="https://github.com/HankLiTW/SCR-Program">Python analysis tool</a>
-<h3 class="sub">Tracking publications by Taiwan-affiliated scholars</h3><p>I led a team collecting publication records from more than 30 economics and finance journals and matching authors to Taiwanese research institutions.</p><a href="https://github.com/HankLiTW/Database-of-Journal">Publication database project</a></div></section></div></main><footer id="contact"><div class="shell foot"><span>Ming-Han Li</span><div><a href="mailto:liminghan045@gmail.com">Email</a><a href="https://github.com/HankLiTW">GitHub</a><a href="https://www.linkedin.com/in/ming-han-li-6b7797216/">LinkedIn</a></div></div></footer></body></html>
+<link rel="stylesheet" href="assets/academic.css?v=ivory-1">
+<link rel="stylesheet" href="assets/research-notebook.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="notebook">
+    <aside class="author-rail" aria-label="Author and navigation">
+      <div class="rail-inner">
+        <div class="author">
+          <img src="assets/MingHanLi.jpg" alt="" width="1378" height="1850">
+          <div>
+            <a class="author-name" href="./">Ming-Han Li</a>
+            <p>Information economics<br>&amp; operations management</p>
+          </div>
+        </div>
+        <nav aria-label="Main navigation">
+          <a href="./">Home</a>
+          <a href="research.html" aria-current="page">Research</a>
+          <a href="cv.html">CV</a>
+          <a href="mailto:liminghan045@gmail.com">Email</a>
+        </nav>
+      </div>
+    </aside>
+    <div class="reading-column">
+      <main id="main">
+        <section class="interests" aria-labelledby="research-interests">
+          <h1 id="research-interests" class="overline">Research interests</h1>
+          <p>I study how information and incentives shape strategic interactions among firms, consumers, and platforms.</p>
+        </section>
+        <article id="working-paper" class="project" aria-labelledby="project-title">
+          <p class="overline">Work in progress</p>
+          <h2 id="project-title">Dynamic Pricing with Online Reviews and Heterogeneous Recency Weights</h2>
+          <p class="project-question">Can a price increase lower a product’s rating even when buyers never rate it on price?</p>
+          <div class="project-controls" hidden>
+            <button type="button" aria-controls="abstract" aria-expanded="false">Abstract</button>
+            <button type="button" aria-controls="project-note" aria-expanded="false">Read the project</button>
+          </div>
+          <section class="paper-panel" id="abstract" aria-label="Abstract">
+            <h3>Abstract</h3>
+            <p>I study a three-period model of a seller facing consumers who share a prior about product quality but place different weights on recent reviews. All buyers observe the same price and contribute to one pool of ratings. Once beliefs diverge, a price increase changes the mix of reviewers across groups and can lower the average rating. I derive conditions under which the seller prices below the single-period monopoly price, and a terminal threshold at which it serves only the more optimistic group. In numerical comparisons, accounting for heterogeneous learning can raise both profit and consumer surplus when both groups are served, while exclusion can reduce consumer surplus.</p>
+          </section>
+          <section class="paper-panel" id="project-note" aria-label="Project notes">
+            <h3>Project notes</h3>
+            <p>Two shoppers read the same reviews. One trusts the latest rating, the other trusts the longer record. How should a seller price when it can charge them only one price?</p>
+            <p>After a disappointing review, the more pessimistic shoppers still willing to buy tend to be those who particularly like the product. Raising the price can push enough of them out to lower the next average rating, even when buyers judge only their experience. In that case, the seller may find it profitable to cut today’s price to protect tomorrow’s demand.</p>
+            <p class="project-date">Ming-Han Li · December 2026</p>
+            <a href="mailto:liminghan045@gmail.com?subject=Research%20enquiry%3A%20Dynamic%20Pricing%20with%20Online%20Reviews">Request the paper by email</a>
+          </section>
+        </article>
+        <section class="extension" aria-labelledby="extension-title">
+          <p class="overline">Model extension</p>
+          <h2 id="extension-title">Investment in product quality</h2>
+          <p>I am extending the model to ask when better reviews give a seller an incentive to invest in quality. An early good review can attract buyers who respond quickly to news. How much is that review worth if the same buyers also forget it quickly?</p>
+        </section>
+        <section class="assistance" aria-labelledby="assistance-title">
+          <h2 class="overline" id="assistance-title">Research assistance</h2>
+          <p class="affiliation">National Taiwan University · 2023–2024</p>
+          <h3>Decision-making autonomy and emotional outcomes</h3><p>Working with Prof. Chen-Ying Huang, I helped design and run a behavioural experiment and built a Python tool that cut data-processing time from two days to three hours.</p><a href="https://github.com/HankLiTW/SCR-Program">Python analysis tool</a>
+<h3 class="sub">Tracking publications by Taiwan-affiliated scholars</h3><p>I led a team collecting publication records from more than 30 economics and finance journals and matching authors to Taiwanese research institutions.</p><a href="https://github.com/HankLiTW/Database-of-Journal">Publication database project</a>
+        </section>
+      </main>
+      <footer id="contact">
+        <a href="mailto:liminghan045@gmail.com">Email</a>
+        <a href="https://github.com/HankLiTW">GitHub</a>
+        <a href="https://www.linkedin.com/in/ming-han-li-6b7797216/">LinkedIn</a>
+      </footer>
+    </div>
+  </div>
+  <script>
+    const controls = document.querySelector('.project-controls');
+    const buttons = [...controls.querySelectorAll('button')];
+
+    function showPanel(id) {
+      for (const button of buttons) {
+        const panel = document.getElementById(button.getAttribute('aria-controls'));
+        const expanded = panel.id === id;
+        panel.hidden = !expanded;
+        button.setAttribute('aria-expanded', String(expanded));
+      }
+    }
+
+    showPanel(location.hash.slice(1));
+    controls.hidden = false;
+    for (const button of buttons) {
+      button.addEventListener('click', () => {
+        const id = button.getAttribute('aria-controls');
+        showPanel(button.getAttribute('aria-expanded') === 'true' ? '' : id);
+      });
+    }
+    window.addEventListener('hashchange', () => showPanel(location.hash.slice(1)));
+  </script>
+</body>
+</html>
